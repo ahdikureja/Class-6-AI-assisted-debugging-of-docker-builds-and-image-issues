@@ -1,5 +1,3 @@
-# Class-6-AI-assisted-debugging-of-docker-builds-and-image-issues
-
 # Class 6 – AI-Assisted Debugging of Docker Builds and Image Issues
 
 ## Project Overview
